@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prompts Library — Tech Sakha</title>
+<meta name="description" content="AI video ke all prompts — script, visuals, captions, voiceover aur growth. Free wale copy karo, premium Skill Pack ya session me.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/tech-sakha-logo.jpg" alt="Tech Sakha logo">
+      <span><span class="brand-name">Tech<b>Sakha</b></span><span class="brand-sub">TECH सखा</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html#demo">Live Demo</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="resources.html">YouTube Resources</a>
+      <a class="nav-link" href="prompts.html">Prompts</a>
+      <a class="nav-link" href="index.html#book">Book Session</a>
+      <a class="nav-link" href="index.html#faq">FAQ</a>
+      <a class="grad-btn header-cta" href="https://wa.me/918457999887" target="_blank" rel="noopener noreferrer">WhatsApp Karo →</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-label="Menu kholo ya band karo"><span></span><span></span><span></span></button>
+  </div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a class="mlink" href="index.html#demo">Live Demo</a>
+    <a class="mlink" href="services.html">Services</a>
+    <a class="mlink" href="resources.html">YouTube Resources</a>
+    <a class="mlink" href="prompts.html">Prompts Library</a>
+    <a class="mlink" href="index.html#how">How It Works</a>
+    <a class="mlink" href="index.html#results">Results</a>
+    <a class="mlink" href="index.html#book">Book Session</a>
+    <a class="mlink" href="index.html#faq">FAQ</a>
+    <a class="mwa" href="https://wa.me/918457999887" target="_blank" rel="noopener noreferrer">WhatsApp — 84579 99887</a>
+  </nav>
+</header>
+
+<main class="page-main">
+<div class="page-head">
+  <a class="back-link" href="index.html">← Home Pe Wapas</a>
+  <p class="hand">Prompts Library</p>
+  <h1>AI Video Ke All Prompts — <span class="grad-text">Ek Jagah</span></h1>
+  <p class="intro">Ye wahi prompts hain jo main apni videos me use karta hoon. Free wale abhi copy karke ya TXT file me download karke use kar lo — premium wale Skill Pack aur 1-on-1 session me milte hain.</p>
+</div>
+
+<div class="page-body">
+  <div class="prompt-controls">
+    <div class="tier-toggle" id="tier-toggle">
+      <button type="button" class="active" data-tier="free">Free Prompts</button>
+      <button type="button" data-tier="paid">Premium Prompts</button>
+    </div>
+    <input type="text" class="prompt-search" id="prompt-search" placeholder="Prompt search karo…">
+  </div>
+  <div class="cat-pills" id="prompt-cats"></div>
+  <p class="prompt-empty" id="prompt-empty" hidden>Is search me koi prompt nahi mila — kuch aur try karo.</p>
+  <div class="prompt-grid" id="prompt-grid"></div>
+  <p class="prompt-foot">Aur prompts chahiye? Home se Skill Pack ya 1-on-1 session lo — saare master prompts wahi milte hain.</p>
+</div>
+
+<script>
+window.__tsPrompts = [{"id": 1, "title": "Viral Hook Script Prompt", "cat": "Script", "tier": "free", "forWhat": "Kisi bhi topic pe pehle 3 second me rokne wali hook line + poori script ki shuruaat.", "body": "Tum ek expert short-video script writer ho. Mera topic hai: [TOPIC]. Ispe 45-second ki Hinglish script likho. Pehli line ek strong hook ho — surprising fact, galatfehmi ya seedha sawaal. Har 8-10 second me ek naya point do, aur aakhir me clear call-to-action."}, {"id": 2, "title": "Story-Style Script Prompt", "cat": "Script", "tier": "free", "forWhat": "Ek character ke around kahani wali video — jisme viewer next part ka wait kare.", "body": "Ek chhoti kahani wali video script likho. Ek simple character lo: [CHARACTER KA NAAM]. Kahani ek problem se shuru ho, beech me ek twist aaye, aur ending ek sawaal pe ruke taaki viewer next part dekhe. Dialogue simple Hindi me, har line 5-7 words ki."}, {"id": 3, "title": "Character Visuals — Sample Prompt", "cat": "Visuals", "tier": "free", "forWhat": "Bolne wala simple character face banane ke liye starter prompt.", "body": "Ek simple 2D cartoon character design karo: gol chehra, kaale baal, black-and-white style, koi realistic shading nahi. Mouth ke 4 shapes — band, halka khula, zyada khula, bada khula (upar ke daant dikhein). Aankhein natural blink ke saath. Head bilkul still rakho."}, {"id": 4, "title": "Word Highlight Captions Prompt", "cat": "Captions", "tier": "free", "forWhat": "Is script ke liye word-by-word highlight captions ka plan.", "body": "Is script ko caption chunks me todo: [SCRIPT PASTE KARO]. Ek time pe 3-5 words se zyada screen pe nahi. Jo word bola jaye wahi highlight ho. Keyword wale words ko alag se mark karo taaki editing me unpe extra emphasis de sakun."}, {"id": 5, "title": "Natural Voiceover Script Prompt", "cat": "Voiceover", "tier": "free", "forWhat": "Script ko bolne-layak natural lines me badalna — bina robotic feel ke.", "body": "Is script ko voiceover ke liye dobara likho: [SCRIPT]. Har line chhoti rakho (5-8 words), jahan saans lene ki jagah ho wahan pause mark karo. Mushkil English words ko simple Hinglish me badlo. Tone dostana rakho, lecture jaisa bilkul nahi."}, {"id": 6, "title": "Thumbnail Text Ideas Prompt", "cat": "Growth", "tier": "free", "forWhat": "Video ke liye 2-3 words wale curiosity bhare thumbnail text options.", "body": "Meri video ka topic hai: [TOPIC]. Iske liye 10 thumbnail text options do — har option 2-3 words ka, ALL CAPS, curiosity wala. Aadhe options sawaal wale hon, aadhe shocking statement wale. Mobile pe chhoti screen pe bhi padhne layak hon."}, {"id": 7, "title": "Visuals Master Prompt", "cat": "Visuals", "tier": "paid", "forWhat": "Mera poora character-animation visual system — har scene, har expression, exact consistency ke saath.", "body": "Poora master prompt Skill Pack aur 1-on-1 session me milta hai — character consistency, mouth shapes, blink timing aur scene planning ke saath."}, {"id": 8, "title": "Retention Framework Prompt", "cat": "Script", "tier": "paid", "forWhat": "Hook → twist → open loop wali poori script structure jo meri viral videos me use hoti hai.", "body": "Poora retention framework Skill Pack aur 1-on-1 session me milta hai — hook formulas, open loops aur ending patterns ke saath."}, {"id": 9, "title": "Full Video Pipeline Prompt", "cat": "Script", "tier": "paid", "forWhat": "Ek hi prompt chain se script, visuals, voiceover aur captions — poora workflow ek saath.", "body": "Poori pipeline prompt chain Skill Pack aur 1-on-1 session me milti hai — topic se final video tak ke saare steps ke saath."}, {"id": 10, "title": "Hook Bank — 50 Ready Hooks", "cat": "Growth", "tier": "paid", "forWhat": "Har niche ke liye ready-to-use hook lines, bina soche seedha video shuru karo.", "body": "Poora 50-hook bank Skill Pack aur 1-on-1 session me milta hai — category-wise ready hooks ke saath."}];
+</script>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="images/tech-sakha-logo.jpg" alt="Tech Sakha logo">
+          <span>Tech <b>Sakha</b></span>
+        </div>
+        <p class="footer-about">AI aur digital skills, simple Hindi me — taaki har creator apne phone se professional videos bana sake.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/techsakha.in" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>@techsakha.in</a>
+          <a href="https://www.instagram.com/mitrajit_22" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>@mitrajit_22</a>
+          <a href="resources.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.5 7.2a2.8 2.8 0 0 0-1.97-1.98C18.8 4.75 12 4.75 12 4.75s-6.8 0-8.53.47A2.8 2.8 0 0 0 1.5 7.2 29.1 29.1 0 0 0 1 12a29.1 29.1 0 0 0 .5 4.8 2.8 2.8 0 0 0 1.97 1.98c1.73.47 8.53.47 8.53.47s6.8 0 8.53-.47a2.8 2.8 0 0 0 1.97-1.98A29.1 29.1 0 0 0 23 12a29.1 29.1 0 0 0-.5-4.8ZM9.75 15.5v-7l6 3.5-6 3.5Z"/></svg>YouTube</a>
+          <a href="https://superprofile.bio/mitrajit22" target="_blank" rel="noopener noreferrer">SuperProfile</a>
+          <a href="https://wa.me/918457999887" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.03c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c.01-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c.01 4.54-3.69 8.22-8.23 8.22Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.13-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.24-.01-.37.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Seekho</h4>
+        <ul>
+          <li><a href="index.html#book">1-on-1 Session — ₹1,999</a></li>
+          <li><a href="index.html#services">Skill Pack — ₹999</a></li>
+          <li><a href="index.html#stories">Student Stories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Free Library</h4>
+        <ul>
+          <li><a href="resources.html">YouTube Resources</a></li>
+          <li><a href="prompts.html">Prompts Library</a></li>
+          <li><a href="index.html#demo">Live Demo</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="https://wa.me/918457999887" target="_blank" rel="noopener noreferrer">WhatsApp — 84579 99887</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="index.html#how">How It Works</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Tech Sakha · Mitrajit Das</p>
+      <p>AI Video Editing · Sirf Phone Se</p>
+      <a href="https://tech-sakha-7eah.vercel.app/admin">Admin Login</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918457999887?text=Hi%20Tech%20Sakha!%20Mujhe%20AI%20video%20editing%20seekhni%20hai." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp pe baat karo">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.03c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c.01-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c.01 4.54-3.69 8.22-8.23 8.22Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.13-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.24-.01-.37.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>
+</a>
+
+<script>
+window.__tsServiceTopics = ["Landing Page", "Business Website", "Premium Website", "Starter Store", "Growth Store", "Reel / Short Editing", "YouTube Video Editing", "Monthly Video Pack", "Social Media Post", "YouTube Thumbnail", "Logo Design", "Monthly Design Pack", "Only Campaign Setup", "Ad Management — Weekly"];
+</script>
+<script src="app.js"></script>
+</body>
+</html>

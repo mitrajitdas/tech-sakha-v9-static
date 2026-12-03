@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech Sakha — Phone se AI Videos Banana Seekho</title>
+<meta name="description" content="Claude AI se poori video editing — script, visuals, voiceover, captions — bina laptop, bina mehenga software. 1-on-1 live session me seekho.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+<header class="site-header" id="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/tech-sakha-logo.jpg" alt="Tech Sakha logo">
+      <span><span class="brand-name">Tech<b>Sakha</b></span><span class="brand-sub">TECH सखा</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html#demo">Live Demo</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="resources.html">YouTube Resources</a>
+      <a class="nav-link" href="prompts.html">Prompts</a>
+      <a class="nav-link" href="index.html#book">Book Session</a>
+      <a class="nav-link" href="index.html#faq">FAQ</a>
+      <a class="grad-btn header-cta" href="https://wa.me/918457999887" target="_blank" rel="noopener noreferrer">WhatsApp Karo →</a>
+    </nav>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-label="Menu kholo ya band karo"><span></span><span></span><span></span></button>
+  </div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a class="mlink" href="index.html#demo">Live Demo</a>
+    <a class="mlink" href="services.html">Services</a>
+    <a class="mlink" href="resources.html">YouTube Resources</a>
+    <a class="mlink" href="prompts.html">Prompts Library</a>
+    <a class="mlink" href="index.html#how">How It Works</a>
+    <a class="mlink" href="index.html#results">Results</a>
+    <a class="mlink" href="index.html#book">Book Session</a>
+    <a class="mlink" href="index.html#faq">FAQ</a>
+    <a class="mwa" href="https://wa.me/918457999887" target="_blank" rel="noopener noreferrer">WhatsApp — 84579 99887</a>
+  </nav>
+</header>
+
+<main class="page-main">
+<div class="page-home">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <canvas id="dotfield" aria-hidden="true"></canvas>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="orb orb-a" aria-hidden="true"></div>
+  <div class="orb orb-b" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-frame" aria-hidden="true"></div>
+    <div class="hero-chips" aria-hidden="true">
+      <span class="hero-chip" style="left:1.5%;top:180px">98,000+ Views</span>
+      <span class="hero-chip" style="right:1.5%;top:128px;animation-delay:1.2s">100% Phone Se</span>
+      <span class="hero-chip" style="right:4.5%;top:345px;animation-delay:2.4s">30–45 Min Live</span>
+    </div>
+
+    <div class="hero-center">
+      <div class="selbox">
+        <div class="anim-frame" aria-hidden="true"></div>
+        <div class="anim-cursor" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 3.5 19 12l-6.2 1.6L9.5 20 5 3.5Z" fill="#7c3aed" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
+        </div>
+        <span class="anim-handle" style="left:0;top:0" aria-hidden="true"></span>
+        <span class="anim-handle" style="right:0;top:0" aria-hidden="true"></span>
+        <span class="anim-handle" style="left:0;bottom:0" aria-hidden="true"></span>
+        <span class="anim-handle" style="right:0;bottom:0" aria-hidden="true"></span>
+        <span class="anim-tag" aria-hidden="true">Mentor · Mitrajit</span>
+        <p class="hero-eyebrow"><span class="dot" aria-hidden="true"></span>AI Video Editing · Phone Se Hi</p>
+        <h1><span class="word-rise" style="animation-delay:0ms">AI</span> <span class="word-rise" style="animation-delay:55ms">Se</span> <span class="word-rise grad-text" style="animation-delay:110ms">Video</span> <span class="word-rise grad-text" style="animation-delay:165ms">Banao,</span> <span class="word-rise" style="animation-delay:220ms">Sirf</span> <span class="word-rise" style="animation-delay:275ms">Apne</span> <span class="word-rise grad-text" style="animation-delay:330ms">Phone</span> <span class="word-rise" style="animation-delay:385ms">Se</span></h1>
+      </div>
+      <p class="hero-sub">Claude AI se poori video editing — script, visuals, voiceover, captions — bina laptop, bina mehenga software. Main khud apni har video aise hi banata hoon, aur 1-on-1 live session me tumhe bhi wahi process sikha dunga.</p>
+      <div class="hero-ctas">
+        <a class="grad-btn" href="index.html#book">1-on-1 Session Book Karo — ₹1,999 →</a>
+        <a class="ghost-btn" href="index.html#services">Skill Pack Dekho — ₹999</a>
+      </div>
+      <p class="hero-note">Live 30–45 min call · Screen share · PDF guide included · Free Claude me bhi ban sakta hai</p>
+      <a class="hero-diff-link" href="index.html#different">Tech Sakha alag kyun hai? ⌄</a>
+    </div>
+
+    <div class="creator-card">
+      <div class="creator-border">
+        <div class="creator-inner">
+          <img src="images/tech-sakha-logo.jpg" alt="Tech Sakha — Mitrajit Das">
+          <p class="creator-name">Mitrajit Das</p>
+          <div class="creator-badges">
+            <span class="pill-soft">CREATOR · MENTOR</span>
+            <span class="pill-green">Khud banata hoon</span>
+          </div>
+          <p class="creator-about">Main theory nahi padhata — meri har video isi process se banti hai, aur 98,000 views wali Claude video bhi aise hi bani thi.</p>
+          <div class="creator-tags">
+            <span>Free Claude Method</span>
+            <span>Phone-First Process</span>
+          </div>
+          <div class="creator-stats">
+            <div>
+              <p class="num"><span data-countup="319924" data-format="inr">0</span><span class="plus">+</span></p>
+              <p class="lbl">Total Views</p>
+            </div>
+            <div>
+              <p class="num"><span data-countup="2590" data-format="k">0</span></p>
+              <p class="lbl">Subscribers</p>
+            </div>
+            <div>
+              <p class="num"><span data-countup="98000" data-format="inr">0</span><span class="plus">+</span></p>
+              <p class="lbl">Top Video Views</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-inner">
+    <div class="marquee-track">
+      <span class="half"><span class="item">CLAUDE AI</span><span class="star">✦</span><span class="item">VIDEO EDITING</span><span class="star">✦</span><span class="item">PHONE SE HI</span><span class="star">✦</span><span class="item">NO LAPTOP</span><span class="star">✦</span><span class="item">1-ON-1 LIVE</span><span class="star">✦</span><span class="item">FREE CLAUDE METHOD</span><span class="star">✦</span><span class="item">SCRIPT → VIDEO</span><span class="star">✦</span></span>
+      <span class="half"><span class="item">CLAUDE AI</span><span class="star">✦</span><span class="item">VIDEO EDITING</span><span class="star">✦</span><span class="item">PHONE SE HI</span><span class="star">✦</span><span class="item">NO LAPTOP</span><span class="star">✦</span><span class="item">1-ON-1 LIVE</span><span class="star">✦</span><span class="item">FREE CLAUDE METHOD</span><span class="star">✦</span><span class="item">SCRIPT → VIDEO</span><span class="star">✦</span></span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ DIFFERENTIATORS ============ -->
+<section id="different" class="diff-sec scroll-mt-24">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="sec-head">
+        <p class="eyebrow">Tech Sakha Alag Kyun Hai</p>
+        <h2>Sab Kuch <span class="grad-text">Ek Line</span> Pe Connected</h2>
+        <p class="sub">Script, visuals, voiceover aur captions — chaaron steps ek hi process me jude hain. Line pe chalte pulse ko dekho: har box apni baari pe active hota hai, bilkul waise hi jaise session me ek ke baad ek step hota hai.</p>
+      </div>
+    </div>
+    <div class="diff-line-wrap">
+      <div class="diff-line" aria-hidden="true"></div>
+      <div class="diff-pulse" aria-hidden="true"></div>
+      <div class="deck grid diff-grid" id="diff-deck">
+        <div class="deck-item" style="--di:0"><div class="card diff-card active">
+          <span class="diff-node" aria-hidden="true"></span>
+          <div class="diff-icon"><span>1</span></div>
+          <p class="diff-big">Free Claude</p>
+          <p class="diff-stat">₹0 extra kharcha</p>
+          <p class="diff-title">Free Claude Method</p>
+          <p class="diff-body">Pro subscription bina bhi wahi best result — session me ye tareeka bhi seekhoge.</p>
+        </div></div>
+        <div class="deck-item" style="--di:1"><div class="card diff-card">
+          <span class="diff-node" aria-hidden="true"></span>
+          <div class="diff-icon"><span>2</span></div>
+          <p class="diff-big">Sirf Phone</p>
+          <p class="diff-stat">0 laptop chahiye</p>
+          <p class="diff-title">Sirf Phone, No Laptop</p>
+          <p class="diff-body">Setup se export tak har step phone pe — laptop ka kharcha hi khatam.</p>
+        </div></div>
+        <div class="deck-item" style="--di:2"><div class="card diff-card">
+          <span class="diff-node" aria-hidden="true"></span>
+          <div class="diff-icon"><span>3</span></div>
+          <p class="diff-big">Live 1-on-1</p>
+          <p class="diff-stat">30–45 min call</p>
+          <p class="diff-title">Live Mentor, Recorded Nahi</p>
+          <p class="diff-body">Video call pe saamne baith ke seekho — doubts wahi ke wahi clear hote hain.</p>
+        </div></div>
+        <div class="deck-item" style="--di:3"><div class="card diff-card">
+          <span class="diff-node" aria-hidden="true"></span>
+          <div class="diff-icon"><span>4</span></div>
+          <p class="diff-big">PDF + Prompts</p>
+          <p class="diff-stat">hamesha ke liye</p>
+          <p class="diff-title">Guide + Master Prompt</p>
+          <p class="diff-body">Session ke baad PDF guide aur ready prompts — taaki kabhi bhoolo hi nahi.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIVE DEMO ============ -->
+<section id="demo" class="demo-sec scroll-mt-24">
+  <div class="wrap demo-grid">
+    <div>
+      <p class="eyebrow">Live Demo</p>
+      <h2 style="margin:12px 0 0;font-size:clamp(34px,5.2vw,58px);font-weight:800;line-height:1.04;letter-spacing:-0.03em">Ek Video Banti Kaise Hai — <span class="grad-text">Khud Dekho</span></h2>
+      <p style="margin:16px 0 0;max-width:576px;font-size:16px;line-height:1.6;color:#57496b">Script se upload tak — wahi 6 steps jo meri har video me use hote hain. Screen pe live dekho, ElevenLabs ki voice suno, aur aakhir me meri asli reel — jise 515K views mile.</p>
+      <ol class="demo-steps">
+        <li><button type="button" class="demo-step active" data-title="Script — Claude se"><span class="n">1</span><span><span class="t">Script — Claude se</span><span class="s">Topic do — Claude poori script likh dega</span></span></button></li>
+        <li><button type="button" class="demo-step" data-title="Reference"><span class="n">2</span><span><span class="t">Reference</span><span class="s">Video ka style aur flow pehle tay hota hai</span></span></button></li>
+        <li><button type="button" class="demo-step" data-title="Voiceover — ElevenLabs se"><span class="n">3</span><span><span class="t">Voiceover — ElevenLabs se</span><span class="s">Natural awaaz, bina mic recording ke</span></span></button></li>
+        <li><button type="button" class="demo-step" data-title="Video Banna"><span class="n">4</span><span><span class="t">Video Banna</span><span class="s">Visuals, animation aur editing — video banti hai</span></span></button></li>
+        <li><button type="button" class="demo-step" data-title="Video Ready"><span class="n">5</span><span><span class="t">Video Ready</span><span class="s">Final render complete — video bilkul tayyar</span></span></button></li>
+        <li><button type="button" class="demo-step" data-title="Captions + Upload"><span class="n">6</span><span><span class="t">Captions + Upload</span><span class="s">Captions likh ke video upload kar do</span></span></button></li>
+      </ol>
+      <div class="demo-controls">
+        <button type="button" id="demo-play-btn" class="grad-btn" style="border-radius:999px;padding:12px 24px;font-size:14px;font-weight:700">Demo Pause Karo</button>
+        <p class="hint">Auto-play · har step ~3 second · result pe ruk jata hai</p>
+      </div>
+      <div class="demo-secret">
+        <h3>🔑 Ek Secret Skill File Bhi Lagti Hai</h3>
+        <p>Har video ke peeche ek secret skill file bhi kaam karti hai — usme video banane ke saare prompts aur poori step-by-step guide hoti hai…</p>
+        <p class="price">₹999 guide ke saath</p>
+        <a href="https://wa.me/918457999887?text=Hi%20Tech%20Sakha!%20Mujhe%20Skill%20Pack%20(%E2%82%B9999%20wala)%20lena%20hai." target="_blank" rel="noopener noreferrer">Skill Pack Lo →</a>
+      </div>
+    </div>
+
+    <div class="phone-wrap">
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="phone-top">
+            <span class="step-lbl" id="demo-step-lbl">STEP 1 / 6</span>
+            <span class="live"><i></i>LIVE DEMO</span>
+          </div>
+          <div class="phone-segs" id="demo-segs"><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="phone-stage">
+            <div data-demo-screen>
+              <p class="kicker">Claude — Script</p>
+              <p class="chat-user">Ek AI video ki script likho — hook strong ho, simple Hindi me 🎬</p>
+              <div class="chat-ai"><p><span id="demo-typed"></span><span class="caret">▍</span></p></div>
+            </div>
+            <div data-demo-screen hidden>
+              <p class="kicker">Reference Video</p>
+              <div class="search-pill"><span class="mag">⌕</span> AI video editing — viral style</div>
+              <div class="ref-list">
+                <div class="ref-item"><span>Phone me Claude Code — free setup</span><span class="d">0:45</span></div>
+                <div class="ref-item sel"><span>Claude AI se video editing — full process</span><span class="d">✓ Select</span></div>
+                <div class="ref-item"><span>AI tools se faceless video</span><span class="d">0:38</span></div>
+              </div>
+              <p class="ref-ok">✓ Reference mil gaya — isi style me video banegi</p>
+            </div>
+            <div data-demo-screen hidden>
+              <p class="kicker">ElevenLabs — Voiceover</p>
+              <div class="voice-box">
+                <p class="quote">“Socho! Tumhare phone me wahi Claude Code chalega jo laptop me chalta hai — aur wo bhi bilkul free!”</p>
+                <p class="vtag">🎙 Voice · Hindi — Natural</p>
+                <span class="gen">Generate</span>
+                <div class="wave-row">
+                  <span class="wave-bar" style="height:14px"></span><span class="wave-bar" style="height:25px;animation-delay:0.1s"></span><span class="wave-bar" style="height:36px;animation-delay:0.2s"></span><span class="wave-bar" style="height:21px;animation-delay:0.3s"></span><span class="wave-bar" style="height:32px;animation-delay:0.4s"></span><span class="wave-bar" style="height:17px;animation-delay:0.5s"></span><span class="wave-bar" style="height:28px;animation-delay:0.6s"></span><span class="wave-bar" style="height:39px;animation-delay:0.1s"></span><span class="wave-bar" style="height:24px;animation-delay:0.2s"></span><span class="wave-bar" style="height:35px;animation-delay:0.3s"></span><span class="wave-bar" style="height:20px;animation-delay:0.4s"></span><span class="wave-bar" style="height:31px;animation-delay:0.5s"></span><span class="wave-bar" style="height:16px;animation-delay:0.6s"></span><span class="wave-bar" style="height:27px;animation-delay:0.1s"></span>
+                </div>
+                <p class="voice-status">ElevenLabs se voice banai ja rahi hai…</p>
+                <div class="voice-prog"><i></i></div>
+              </div>
+            </div>
+            <div data-demo-screen hidden>
+              <p class="kicker">Video Editor — Timeline</p>
+              <div class="timeline-box">
+                <div class="blink-face"><span class="eye l"></span><span class="eye r"></span><span class="mouth"></span></div>
+                <div class="tl-rows">
+                  <div class="row"><span>Visuals</span><span class="bar" style="width:75%;background:#8b5cf6"></span></div>
+                  <div class="row"><span>Animation</span><span class="bar" style="width:66%;background:#d946ef"></span></div>
+                  <div class="row"><span>Voiceover — ElevenLabs</span><span class="bar" style="width:80%;background:#10b981"></span></div>
+                  <div class="row"><span>Music</span><span class="bar" style="width:50%;background:#f59e0b"></span></div>
+                  <div class="row"><span>Effects</span><span class="bar" style="width:33%;background:#0ea5e9"></span></div>
+                </div>
+                <div class="tl-playhead-wrap"><span class="playhead"></span></div>
+                <p class="tl-note">Video ban rahi hai… visuals + voice sync ho rahe hain</p>
+              </div>
+            </div>
+            <div data-demo-screen hidden>
+              <div class="ready-wrap">
+                <svg class="check-draw" width="80" height="80" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="#1faa55" stroke-width="3" opacity="0.25"/><path fill="none" stroke="#1faa55" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M14 27l8 8 16-18"/></svg>
+                <p class="ready-title">Video Ready!</p>
+                <span class="ready-play">▶ Play Video</span>
+                <div class="ready-chips"><span>1080 × 1920 · MP4</span><span class="ok">Render 100% ✓</span></div>
+              </div>
+            </div>
+            <div data-demo-screen hidden>
+              <div class="reel-head">
+                <img src="images/tech-sakha-logo.jpg" alt="Tech Sakha">
+                <div class="who"><b>mitrajit_22</b><span>Mitrajit Das · Tech Sakha</span></div>
+                <span class="prof">Profile</span>
+              </div>
+              <p class="reel-cap">✍️ Caption likh ke upload ho gaya: ‘Phone se AI video banana seekho 🚀’ #AI #VideoEditing #TechSakha</p>
+              <div class="reel-embed"><iframe src="https://www.instagram.com/reel/DeiP2jkPRSA/embed" title="Tech Sakha Instagram reel" allowfullscreen loading="lazy"></iframe></div>
+              <p class="reel-views"><span data-countup="515000" data-format="inr" data-duration="2000">0</span> views</p>
+              <p class="reel-actions">❤️ Like&nbsp;&nbsp;💬 Comment&nbsp;&nbsp;↗️ Share&nbsp;&nbsp;● Published</p>
+            </div>
+          </div>
+          <div class="phone-caption"><span id="demo-caption">Script — Claude se</span><b id="demo-cap-num">1 / 6</b></div>
+        </div>
+      </div>
+      <div class="demo-below">
+        <span class="views-chip">▶ 515K Views</span>
+        <h3>Claude se apna YouTube channel chalao</h3>
+        <p>Yahi 6-step process · meri asli Instagram reel — Step 6 pe screen me chalti hai</p>
+        <a href="https://www.instagram.com/mitrajit_22/reel/DeiP2jkPRSA/" target="_blank" rel="noopener noreferrer">Instagram pe reel dekho ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROBLEM / SOLUTION ============ -->
+<section id="why" class="section-pad scroll-mt-24">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="sec-head">
+        <p class="eyebrow">Why Tech Sakha</p>
+        <h2>Scattered Tools Se Ek Simple Process Tak</h2>
+        <p class="sub">Paanch alag apps aur ghanton ki mehnat, ya ek phone aur ek clear process — choice tumhari hai.</p>
+      </div>
+    </div>
+    <div class="ps-grid">
+      <div class="reveal">
+        <div class="ps-card">
+          <span class="ps-tag red">✕ PEHLE</span>
+          <h3>Sab kuch, kahin aur.</h3>
+          <div class="ps-chips"><span>Editing app</span><span>Script alag se</span><span>Voiceover alag</span><span>Thumbnail alag</span><span>Laptop zaroori</span></div>
+          <ul class="ps-list">
+            <li>✕ Har video pe 4–5 ghante, fir bhi result average</li>
+            <li>✕ Mehenga editing software aur laptop ka kharcha</li>
+            <li>✕ YouTube tutorials dekh ke confusion, koi guide nahi</li>
+          </ul>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="ps-card plum plum-panel-ps">
+          <span class="ps-tag green">✓ TECH SAKHA KE SAATH</span>
+          <h3>Ek Phone. Ek Process. Poori Video.</h3>
+          <div class="ps-icons" aria-hidden="true"><span>✎</span><span>▦</span><span class="hot">✦</span><span>🎙</span><span>▶</span></div>
+          <ul class="ps-list">
+            <li>✓ Script se final video tak — Claude AI tumhare phone pe</li>
+            <li>✓ Character animation, captions, voiceover — sab ek workflow me</li>
+            <li>✓ Live seekho, doubts wahi ke wahi clear</li>
+          </ul>
+        </div>
+      </div>
+      <span class="ps-vs" aria-hidden="true">VS</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEEKHO TABS ============ -->
+<section id="services" class="learn-sec scroll-mt-24">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Services</p>
+      <h2>Seekhne Ka Tumhara Tareeka Chuno</h2>
+      <p class="sub">Live mentorship chahiye ya khud seekhne wala pack — dono me wahi process jo main apni videos me use karta hoon.</p>
+    </div>
+
+    <div class="tab-bar" id="tab-bar">
+      <div class="tab-thumb" id="tab-thumb" aria-hidden="true"></div>
+      <div class="tab-list" role="tablist" aria-label="Seekhne ke tareeke">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true">1-on-1 Session</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false">Skill Pack</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false">YouTube Channel</button>
+      </div>
+    </div>
+    <div class="tab-progress"><div class="tab-progress-fill" id="tab-progress-fill"></div></div>
+
+    <!-- Panel 1: 1-on-1 Session -->
+    <div class="tab-panels anim-panel" data-tab-panel>
+      <div class="card tab-panel-card">
+        <h3>1-on-1 AI Video Editing Mentorship</h3>
+        <p class="lead">Live video call pe sirf tum aur main. Screen share pe poora process — phone pe Claude setup se lekar pehli complete video tak — tumhare saamne, tumhare sawalon ke saath.</p>
+        <div class="fact-grid">
+          <div class="fact-box"><p><span>⏱️</span>30–45 Minute</p><small>Ek live session ki poori length</small></div>
+          <div class="fact-box"><p><span>📅</span>Ek Hi Session</p><small>One-time — koi lamba course ya hafto ka wait nahi</small></div>
+          <div class="fact-box"><p><span>🕐</span>Roz 5 Time Slots</p><small>11 AM · 1 PM · 4 PM · 6 PM · 8 PM — jo suit kare chuno</small></div>
+          <div class="fact-box"><p><span>📱</span>Sirf Phone Se</p><small>Video call + screen share, laptop nahi chahiye</small></div>
+        </div>
+        <h4 class="agenda-title">Session Me Kya-Kya Hoga</h4>
+        <ol class="agenda">
+          <li><span class="n">1</span><div><p>Claude setup</p><small>Phone pe Claude ready karo — free method ke saath.</small></div></li>
+          <li><span class="n">2</span><div><p>Script likho</p><small>Hook aur retention wali script, tumhare topic pe.</small></div></li>
+          <li><span class="n">3</span><div><p>Visuals + character animation</p><small>Character aur scenes — consistent style me.</small></div></li>
+          <li><span class="n">4</span><div><p>Voiceover + captions</p><small>Natural voice aur word-synced captions.</small></div></li>
+          <li><span class="n">5</span><div><p>Pehli video saath me</p><small>Session me hi tumhari pehli video ready.</small></div></li>
+          <li><span class="n">6</span><div><p>Doubts &amp; Q&amp;A</p><small>PDF guide + Visuals Master Prompt saath me.</small></div></li>
+        </ol>
+      </div>
+      <div class="plum-panel-price price-panel">
+        <span class="price-badge"><span class="live-dot"></span>LIVE SESSION · LIMITED SLOTS</span>
+        <p class="price-kicker">One-Time</p>
+        <p class="price-big">₹1,999<small>/ session</small></p>
+        <p class="desc">Ek hi session me poora workflow clear. Neeche calendar se apna slot chuno aur confirm karo.</p>
+        <ul class="price-points">
+          <li><span class="tick">✓</span>Live 30–45 minute personal call, screen share ke saath</li>
+          <li><span class="tick">✓</span>Phone pe Claude ka poora setup, step by step</li>
+          <li><span class="tick">✓</span>Doubts aur Q&amp;A — session tumhare pace pe</li>
+          <li><span class="tick">✓</span>PDF guide + Visuals Master Prompt included</li>
+          <li><span class="tick">✓</span>Free Claude me bhi ban sakta hai — Pro zaroori nahi</li>
+        </ul>
+        <div class="price-box">
+          <h5>Slot Booking — 3 Easy Steps</h5>
+          <ol>
+            <li><b>1.</b> Neeche calendar se date aur time slot chuno</li>
+            <li><b>2.</b> Apna naam aur WhatsApp number bharo</li>
+            <li><b>3.</b> Confirm karo — details WhatsApp pe milenge</li>
+          </ol>
+          <h5 style="margin-top:16px">Roz Ke Time Slots</h5>
+          <div class="slot-chips"><span>11:00 AM</span><span>1:00 PM</span><span>4:00 PM</span><span>6:00 PM</span><span>8:00 PM</span></div>
+        </div>
+        <a class="grad-btn price-cta" href="index.html#book">Apna Slot Book Karo →</a>
+        <p class="price-note">Payment details WhatsApp pe confirm honge</p>
+      </div>
+    </div>
+
+    <!-- Panel 2: Skill Pack -->
+    <div class="tab-panels anim-panel" data-tab-panel hidden>
+      <div class="card tab-panel-card">
+        <h3>Skill Pack — Khud Seekho, Apne Time Pe</h3>
+        <p class="lead">Video banane ka poora ready-to-use pack — skill file, step-by-step guide aur master prompts, sab ek jagah. Live session ka time nahi hai to ye pack lo aur apne time pe, apni speed pe seekho.</p>
+        <ul class="tick-list">
+          <li><span class="tick">✓</span>Video-making prompts — script se captions tak</li>
+          <li><span class="tick">✓</span>Step-by-step PDF guide — har step screenshot ke saath</li>
+          <li><span class="tick">✓</span>Visuals Master Prompt — character consistency ke saath</li>
+          <li><span class="tick">✓</span>Phone-based workflow — laptop ki zaroorat nahi</li>
+          <li><span class="tick">✓</span>Free Claude method — bina Pro ke wahi result</li>
+        </ul>
+      </div>
+      <div class="plum-panel-price price-panel">
+        <span class="price-badge"><span class="live-dot"></span>INSTANT · KHUD SEEKHO</span>
+        <p class="price-kicker">One-Time</p>
+        <p class="price-big">₹999<small>/ pack</small></p>
+        <p class="desc">Ek baar lo, hamesha ke liye tumhara. WhatsApp pe order karo, pack mil jayega.</p>
+        <a class="grad-btn price-cta" href="https://wa.me/918457999887?text=Hi%20Tech%20Sakha!%20Mujhe%20Skill%20Pack%20(%E2%82%B9999%20wala)%20lena%20hai." target="_blank" rel="noopener noreferrer">WhatsApp Pe Order Karo →</a>
+        <p class="price-note">Order ke baad pack WhatsApp/email pe bheja jayega</p>
+      </div>
+    </div>
+
+    <!-- Panel 3: YouTube Channel -->
+    <div class="tab-panels anim-panel" data-tab-panel hidden>
+      <div class="card tab-panel-card">
+        <h3>YouTube Pe Seekho — Free</h3>
+        <p class="lead">Tech Sakha YouTube channel pe Claude aur free AI tools ke practical Hindi tutorials — phone pe setup se lekar poori video tak. Pehle free me seekho, phir decide karo.</p>
+        <ul class="tick-list">
+          <li><span class="tick">✓</span>Claude tutorials — Hindi me, step-by-step</li>
+          <li><span class="tick">✓</span>Phone guides — bina laptop ke poora setup</li>
+          <li><span class="tick">✓</span>Free tools — bina paise ke AI workflow</li>
+          <li><span class="tick">✓</span>3,19,924+ total views ke saath proven content</li>
+        </ul>
+      </div>
+      <div class="plum-panel-price price-panel">
+        <span class="price-badge"><span class="live-dot red"></span>TECH सखा · YOUTUBE</span>
+        <p class="price-kicker">Channel</p>
+        <p class="price-big">2.6K</p>
+        <p style="margin:4px 0 0;font-size:16px;font-weight:600;color:#c4a6ff">subscribers</p>
+        <p class="desc">Meri sabse zyada dekhi gayi Claude video ko 98,000 views mile hain — kyunki ye theory nahi, karke dikhaya hua hai.</p>
+        <a class="grad-btn price-cta" href="resources.html">Video Resources Dekho →</a>
+        <p class="price-note">Har video ke skill files, guides aur prompts — Resources page pe free download</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES TEASER ============ -->
+<section class="teaser-sec">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="font-hand" style="font-size:32px;font-weight:700;line-height:1;color:#7c3aed;margin:0">Aur Bhi Services</p>
+      <h2 style="margin:12px 0 0;font-size:clamp(34px,5.2vw,58px);font-weight:800;line-height:1.04;letter-spacing:-0.03em">Sirf Mentorship Nahi — <span class="grad-text">Poora Kaam Milta Hai</span></h2>
+      <p style="margin:16px 0 0;max-width:672px;font-size:16px;line-height:1.6;color:#57496b">Website banana ho, reels edit karni ho, design chahiye ho ya ads chalane hon — sab kuch ek hi jagah, AI ki speed ke saath. Saare prices starting prices hain — final quote kaam dekh ke milta hai.</p>
+    </div>
+    <div class="deck grid teaser-grid" id="teaser-deck">
+      <div class="deck-item" style="--di:0"><a class="card card-warm card-hover teaser-card" href="services.html"><span class="ic" aria-hidden="true">🌐</span><h3>Website Development</h3><p class="pr">₹10,000+ se</p><span class="go">Details →</span></a></div>
+      <div class="deck-item" style="--di:1"><a class="card card-warm card-hover teaser-card" href="services.html"><span class="ic" aria-hidden="true">🛒</span><h3>E-commerce Website</h3><p class="pr">₹24,999+ se</p><span class="go">Details →</span></a></div>
+      <div class="deck-item" style="--di:2"><a class="card card-warm card-hover teaser-card" href="services.html"><span class="ic" aria-hidden="true">🎬</span><h3>Video Editing</h3><p class="pr">₹800+ se</p><span class="go">Details →</span></a></div>
+      <div class="deck-item" style="--di:3"><a class="card card-warm card-hover teaser-card" href="services.html"><span class="ic" aria-hidden="true">🎨</span><h3>Graphic Designing</h3><p class="pr">₹499+ se</p><span class="go">Details →</span></a></div>
+      <div class="deck-item" style="--di:4"><a class="card card-warm card-hover teaser-card" href="services.html"><span class="ic" aria-hidden="true">📣</span><h3>Ad Management</h3><p class="pr">₹500+ se</p><span class="go">Details →</span></a></div>
+    </div>
+    <div class="teaser-cta"><a class="grad-btn" href="services.html">Saari Services Aur Prices Dekho →</a></div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="how" class="how-sec scroll-mt-24">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">How It Works</p>
+      <h2>Booking Se Pehli Video Tak</h2>
+      <p class="sub">Scroll karo aur dekho — chaar simple steps me tum apni pehli AI video bana loge.</p>
+    </div>
+    <div class="how-track" id="how-track">
+      <div class="how-rail" aria-hidden="true"></div>
+      <div class="how-fill" id="how-fill" aria-hidden="true"></div>
+      <ol class="how-list">
+        <li data-step>
+          <span class="how-num">1</span>
+          <div class="how-body"><h3>Slot Book Karo</h3><span class="when">2 minute</span><p>Neeche calendar se apni date aur time chuno. Confirm karte hi tumhe WhatsApp pe session details milenge.</p></div>
+        </li>
+        <li data-step>
+          <span class="how-num">2</span>
+          <div class="how-body"><h3>Live Call Pe Milte Hain</h3><span class="when">30–45 min</span><p>Video call pe screen share ke saath poora process live. Phone pe Claude setup se shuru karte hain.</p></div>
+        </li>
+        <li data-step>
+          <span class="how-num">3</span>
+          <div class="how-body"><h3>Saath Me Pehli Video Banao</h3><span class="when">session me hi</span><p>Script, visuals, character animation, voiceover, captions — har step tum khud mere saath karoge, taaki haath set ho jaye.</p></div>
+        </li>
+        <li data-step>
+          <span class="how-num">4</span>
+          <div class="how-body"><h3>Guide Ke Saath Khud Continue Karo</h3><span class="when">hamesha ke liye</span><p>Session ke baad PDF guide aur Visuals Master Prompt tumhare paas — jab chaaho, apni agli video khud banao.</p></div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESULTS BAND ============ -->
+<section id="results" class="results-band scroll-mt-24">
+  <div class="plum-panel-results results-inner">
+    <p class="eyebrow">Results</p>
+    <h2>Theory Nahi, Karke Dikhaya Hai</h2>
+    <div class="results-grid">
+      <div class="stat">
+        <p class="num"><span data-countup="2590" data-format="k">0</span></p>
+        <p class="lbl">YouTube subscribers</p>
+        <p class="sub2">Tech Sakha channel pe</p>
+      </div>
+      <div class="stat">
+        <p class="num"><span data-countup="319924" data-format="inr">0</span><span class="plus">+</span></p>
+        <p class="lbl">Total video views</p>
+        <p class="sub2">poore channel pe</p>
+      </div>
+      <div class="stat">
+        <p class="num"><span data-countup="98000" data-format="inr">0</span><span class="plus">+</span></p>
+        <p class="lbl">Views sabse popular</p>
+        <p class="sub2">Claude video pe</p>
+      </div>
+      <div class="stat">
+        <p class="num"><span data-countup="10" data-format="inr">0</span></p>
+        <p class="lbl">Practical tutorial videos</p>
+        <p class="sub2">aur counting</p>
+      </div>
+    </div>
+    <p class="results-sync">YouTube se live sync · Last update: 2 Dec, 3:18 pm</p>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section id="stories" class="section-pad scroll-mt-24">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Student Stories</p>
+      <h2>Jinhone Seekha, Unhi Ki Zubaani</h2>
+      <p class="sub">Cards ko left ya right drag karo, button dabao, ya bas ruk ke padho — slider khud har kuch seconds me agla review le aayega.</p>
+    </div>
+
+    <div class="testi-viewport" id="testi-viewport" role="region" aria-label="Student testimonials slider">
+      <div class="testi-stage">
+        <article class="coverflow-card" aria-hidden="true">
+          <div class="card testi-card">
+            <span class="testi-quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="testi-rating">★ 10/10</span>
+            <p class="testi-quote">Hi everyone! This video is for Tech Sakha and specially for Mitrajit. Thank you so much Mitrajit, aapne bahut acche se Video Editing sikhaya aur AI se Video Editing kaise karte hain, yeh mere liye bahut naya tha. I highly recommend to everyone jo bhi AI Video Editing seekhna chahta hai, woh Mitrajit ka 1-on-1 Session book kare aur jaldi se jaldi Enroll kare! Thank you Tech Sakha &amp; Mitrajit!</p>
+            <div class="testi-who">
+              <img src="images/simran-profile.jpg" alt="Simran Jha">
+              <div class="nm">
+                <b>Simran Jha</b>
+                <span>1-on-1 Session Student</span>
+                <span class="stars" aria-label="Rating 10/10">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="coverflow-card" aria-hidden="true">
+          <div class="card testi-card">
+            <span class="testi-quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="testi-rating">★ 10/10</span>
+            <p class="testi-quote">Bhai 1:1 session leke mza aa gya
+1. Awesome / 10
+2. Bahot acche se smjh aya or bahot useful workflow hai
+3. Mai chahta future me or bhi alg alg sessions karu tmhare sath
+Haan zarur bhai 🤝</p>
+            <div class="testi-who">
+              <span class="testi-avatar">N</span>
+              <div class="nm">
+                <b>Nadim</b>
+                <span>1-on-1 Session Student</span>
+                <span class="stars" aria-label="Rating 10/10">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="coverflow-card" aria-hidden="true">
+          <div class="card testi-card">
+            <span class="testi-quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="testi-rating">★ 10/10</span>
+            <p class="testi-quote">Bahut Badiya raha experience
+1. 10 ⭐
+2. ha bilkul
+3. ha bilkul aapko connect karta hi Jaise hi koi requirment aayegi</p>
+            <div class="testi-who">
+              <span class="testi-avatar">V</span>
+              <div class="nm">
+                <b>Vivek</b>
+                <span>Jewellery Web Dev</span>
+                <span class="stars" aria-label="Rating 10/10">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="coverflow-card" aria-hidden="true">
+          <div class="card testi-card">
+            <span class="testi-quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="testi-rating">★ 8/10</span>
+            <p class="testi-quote">1 apka Video Accha Laga But 10 Me Se 8 Rating deta hu
+2 Apke Sath Continue kam karna Chahta hu
+3 Apke Bare Me Mai Apna Friend ko bataya hai</p>
+            <div class="testi-who">
+              <span class="testi-avatar">B</span>
+              <div class="nm">
+                <b>Bittu</b>
+                <span>1-on-1 Session Student</span>
+                <span class="stars" aria-label="Rating 8/10">★★★★☆</span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="coverflow-card" aria-hidden="true">
+          <div class="card testi-card">
+            <span class="testi-quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="testi-rating">★ 9/10</span>
+            <p class="testi-quote">Thank you so much! 🙌 Session genuinely helpful tha, 9/10 dungi. Workflow clearly samajh aaya aur ab practice kar rahi hu, kaafi useful laga. Haan, future me aise sessions chahiye aur dost logo ko bhi bataungi. ❤️</p>
+            <div class="testi-who">
+              <span class="testi-avatar">S</span>
+              <div class="nm">
+                <b>Soumya</b>
+                <span>1-on-1 Session Student</span>
+                <span class="stars" aria-label="Rating 9/10">★★★★☆</span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="coverflow-card" aria-hidden="true">
+          <div class="card testi-card">
+            <span class="testi-quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="testi-rating">★ 10/10</span>
+            <p class="testi-quote">Session was amazing. Learned new things and tricks
+It&#x27;s really worth it just need to understand what is our requirement
+In future i will do more session and i will recommend my friend also, because it&#x27;s worth it</p>
+            <div class="testi-who">
+              <span class="testi-avatar">S</span>
+              <div class="nm">
+                <b>Shreezan   🇳🇵</b>
+                <span>1-on-1 Session Student</span>
+                <span class="stars" aria-label="Rating 10/10">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="coverflow-card" aria-hidden="true">
+          <div class="card testi-card">
+            <span class="testi-quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="testi-rating">★ 8/10</span>
+            <p class="testi-quote">8 / Yes / Yes</p>
+            <div class="testi-who">
+              <span class="testi-avatar">R</span>
+              <div class="nm">
+                <b>Roshan</b>
+                <span>1-on-1 Session Student</span>
+                <span class="stars" aria-label="Rating 8/10">★★★★☆</span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="coverflow-card" aria-hidden="true">
+          <div class="card testi-card">
+            <span class="testi-quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="testi-rating">★ 10/10</span>
+            <p class="testi-quote">1 Session was 10/10 bro
+2 ha workflow Samajh aaya and bahut useful hai
+3 ha surely future sessions karenge 🤝
+Surely bro agar koi guide chaiye hogi to bata dunga
+Thankyou you for your support</p>
+            <div class="testi-who">
+              <span class="testi-avatar">A</span>
+              <div class="nm">
+                <b>Atul</b>
+                <span>1-on-1 Session Student</span>
+                <span class="stars" aria-label="Rating 10/10">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="coverflow-card" aria-hidden="true">
+          <div class="card testi-card">
+            <span class="testi-quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="testi-rating">★ 8.5/10</span>
+            <p class="testi-quote">Hello, good morning! Ye video main specially Mitrajit ke liye bana raha hoon. Recently ek 1-on-1 session kiya — Claude AI se Instagram Content banana seekha! Pehle mera knowledge 0% tha — YouTube dekhkar overburden of knowledge &amp; confusion tha! Lekin Mitrajit ne itna achhe se time diya — I recommend 🤝 this to everyone! Dedicated time se extend hoke sikhaya — koi hadbadi nahi 🎉 har cheez bariki se! Pehli baar seekh raha tha, isliye baar-baar 🙏 aur patience se sikhaya! Confusions bahut the, lekin Mitrajit 🙌 ne har ek doubt door kar diya!</p>
+            <div class="testi-who">
+              <span class="testi-avatar">S</span>
+              <div class="nm">
+                <b>Session Student</b>
+                <span>1-on-1 Session · Client Story</span>
+                <span class="stars" aria-label="Rating 8.5/10">★★★★☆</span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="coverflow-card" aria-hidden="true">
+          <div class="card testi-card">
+            <span class="testi-quote-mark" aria-hidden="true">&ldquo;</span>
+            <span class="testi-rating">★ 10/10</span>
+            <p class="testi-quote">Haan bohot ache se
+Definitely</p>
+            <div class="testi-who">
+              <span class="testi-avatar">S</span>
+              <div class="nm">
+                <b>Session Student</b>
+                <span>1-on-1 Session Student</span>
+                <span class="stars" aria-label="Rating 10/10">★★★★★</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="testi-nav">
+        <button type="button" class="testi-arrow" id="testi-prev" aria-label="Pichhla testimonial">←</button>
+        <div class="testi-dots" id="testi-dots"></div>
+        <button type="button" class="testi-arrow" id="testi-next" aria-label="Agla testimonial">→</button>
+      </div>
+    </div>
+
+    <div class="testi-below">
+      <a class="plum-panel testi-below-ig" href="https://www.instagram.com/mitrajit_22" target="_blank" rel="noopener noreferrer">
+        <span class="ic">▶</span>
+        <span><b>Video Testimonials Dekho</b><span>Instagram ‘FEEDBACK’ highlight me real students</span></span>
+      </a>
+      <div class="testi-below-note">
+        <h3>Review Khud Dekh Ke Decide Karo</h3>
+        <p>Upar slider me students ke reviews hain. Aur chahiye to session lene se pehle WhatsApp pe testimonials maang sakte ho — khud dekh ke decide karo.</p>
+        <a class="ghost-btn" href="https://wa.me/918457999887?text=Hi%20Tech%20Sakha!%20Mujhe%20students%20ke%20testimonials%20dekhne%20hain." target="_blank" rel="noopener noreferrer">Testimonials Maango →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOOKING ============ -->
+<section id="book" class="book-sec scroll-mt-24">
+  <div class="wrap book-grid">
+    <div class="book-copy">
+      <p class="font-hand" style="font-size:32px;font-weight:700;line-height:1;color:#7c3aed;margin:0">Book Your Session</p>
+      <h2 style="margin:12px 0 0;font-size:clamp(34px,5.2vw,58px);font-weight:900;line-height:1.04;letter-spacing:-0.03em">Apna 1-on-1 Slot Chuno</h2>
+      <p class="lead">Date aur time select karo, apna naam aur WhatsApp number daalo — confirm karte hi booking details tumhare WhatsApp pe bhejne ke liye ready ho jayenge.</p>
+      <ul class="book-ticks">
+        <li><span class="tick">✓</span>Live 30–45 min call, screen share ke saath</li>
+        <li><span class="tick">✓</span>PDF guide + Visuals Master Prompt included</li>
+        <li><span class="tick">✓</span>Session fee ₹1,999 — payment WhatsApp pe confirm hoga</li>
+        <li><span class="tick">✓</span>Doubts ke liye session ke baad bhi WhatsApp support</li>
+      </ul>
+      <div class="book-facts">
+        <div class="book-fact"><p><span>⏱️</span>30–45 Minute</p><small>Ek live session ki length</small></div>
+        <div class="book-fact"><p><span>📅</span>Ek Hi Session</p><small>One-time — lamba course nahi</small></div>
+        <div class="book-fact"><p><span>🕐</span>Roz 5 Slots</p><small>11 AM se 8 PM ke beech</small></div>
+        <div class="book-fact"><p><span>📱</span>Sirf Phone Se</p><small>Screen share ke saath seekho</small></div>
+      </div>
+    </div>
+
+    <div class="book-form" id="booking-form">
+      <div class="step-chips"><span class="step-chip">1 Date</span><span class="step-chip">2 Time</span><span class="step-chip">3 Details</span></div>
+      <button type="button" class="quick-book" id="book-quick">⚡ Fatafat Booking — Sabse Pehla Slot Auto-Select Karo</button>
+      <p class="form-label">Calendar<span class="hint">Agli available dates</span></p>
+      <div class="date-grid" id="book-dates"></div>
+      <p class="form-label">Time Slot Chuno</p>
+      <div class="slot-row" id="book-slots"></div>
+      <label class="field">Tumhara Naam<input type="text" id="book-name" placeholder="Jaise: Rahul Sharma"></label>
+      <label class="field">WhatsApp Number<input type="tel" id="book-phone" inputmode="tel" placeholder="10-digit mobile number"></label>
+      <label class="field">Kuch batana hai? (optional)<textarea id="book-note" rows="2" placeholder="Jaise: Main faceless channel ke liye seekhna chahta hoon"></textarea></label>
+      <div class="summary-pill" id="book-summary" hidden></div>
+      <p class="form-error" id="book-error" hidden></p>
+      <button type="button" class="grad-btn book-submit" id="book-submit">Session Confirm Karo — ₹1,999</button>
+      <p class="book-note">Confirm karte hi animated confirmation milega · Payment WhatsApp pe hoga</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="section-pad scroll-mt-24">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">FAQ</p>
+      <h2>Aksar Poochhe Jaane Wale Sawaal</h2>
+    </div>
+    <div class="deck faq-list">
+      <div class="deck-item" style="--di:0"><div class="faq-item card">
+        <button type="button" class="faq-q" aria-expanded="false"><span>Kya mujhe laptop chahiye hoga?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Nahi. Poora process phone-first hai — Claude setup, visuals, voiceover, captions aur final video, sab kuch tumhare phone pe hi hoga. Laptop ki zaroorat hi nahi hai.</p></div>
+      </div></div>
+      <div class="deck-item" style="--di:1"><div class="faq-item card">
+        <button type="button" class="faq-q" aria-expanded="false"><span>Claude Pro nahi hai, toh kya main seekh sakta hoon?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Haan, bilkul. Session me main ye bhi sikhaata hoon ki free Claude me bhi ban sakta hai — bina Pro subscription ke wahi best result kaise nikalein.</p></div>
+      </div></div>
+      <div class="deck-item" style="--di:2"><div class="faq-item card">
+        <button type="button" class="faq-q" aria-expanded="false"><span>1-on-1 session me kya-kya milega?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Live 30–45 minute video call screen share ke saath, tumhare saare doubts ka Q&amp;A, session ke baad PDF guide aur Visuals Master Prompt. Fee ek baar ki ₹1,999 hai.</p></div>
+      </div></div>
+      <div class="deck-item" style="--di:3"><div class="faq-item card">
+        <button type="button" class="faq-q" aria-expanded="false"><span>Skill Pack aur Session me kya fark hai?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Skill Pack (₹999) me skill file + guide milta hai jisse tum khud apne time pe seekhte ho. Session (₹1,999) me main live call pe tumhe personally sikhaata hoon, doubts wahi clear hote hain aur guide + prompt bhi included hai.</p></div>
+      </div></div>
+      <div class="deck-item" style="--di:4"><div class="faq-item card">
+        <button type="button" class="faq-q" aria-expanded="false"><span>Payment kaise karna hai?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Booking confirm karne ke baad payment details tumhe WhatsApp (84579 99887) pe milenge. Payment ke baad tumhara slot pakka ho jata hai aur session details bhej diye jate hain.</p></div>
+      </div></div>
+      <div class="deck-item" style="--di:5"><div class="faq-item card">
+        <button type="button" class="faq-q" aria-expanded="false"><span>Main kis type ki videos banana seekhunga?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Wahi style jo meri khud ki viral videos me hai — AI character animation, motion graphics, word-synced captions aur engaging storytelling. Faceless videos se lekar channel content tak, process sab pe kaam karta hai.</p></div>
+      </div></div>
+      <div class="deck-item" style="--di:6"><div class="faq-item card">
+        <button type="button" class="faq-q" aria-expanded="false"><span>Kya tum website, video editing ya design ka kaam bhi karte ho?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Haan — mentorship ke alawa main website development, e-commerce websites, video editing, graphic designing aur ad management ki services bhi deta hoon. Saari details aur starting prices Services page pe hain — wahan se seedha WhatsApp pe baat karke order kar sakte ho.</p></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FREE LIBRARY ============ -->
+<section class="teaser-sec">
+  <div class="lib-wrap">
+    <div class="reveal">
+      <p class="font-hand" style="font-size:32px;font-weight:700;line-height:1;color:#7c3aed;margin:0">Free Library</p>
+      <h2 style="margin:12px 0 0;font-size:clamp(34px,5.2vw,58px);font-weight:900;line-height:1.04;letter-spacing:-0.03em">Videos Ke <span class="grad-text">Resources Aur Prompts</span></h2>
+      <p style="margin:16px 0 0;max-width:672px;font-size:16px;line-height:1.6;color:#57496b">Har YouTube video ke saath jo skill file, guide ya assets diye hain — sab yahan ek jagah. Aur AI video banane ke ready-to-use prompts, free aur premium dono.</p>
+    </div>
+    <div class="deck deck-mb-16 grid lib-grid">
+      <div class="deck-item" style="--di:0"><a class="card card-warm card-hover lib-card" href="resources.html"><span class="ic" aria-hidden="true">📥</span><h3>YouTube Video Resources</h3><p>Kaun si video me kya diya — skill files, guides, assets aur links, har video ke saath. Jo chahiye, wahi se download kar lo.</p><span class="go">Saare Resources Kholo →</span></a></div>
+      <div class="deck-item" style="--di:1"><a class="card card-warm card-hover lib-card" href="prompts.html"><span class="ic" aria-hidden="true">💬</span><h3>AI Video Prompts Library</h3><p>Script, visuals, captions, voiceover — mere khud ke use kiye hue prompts. Kuch free hain, kuch premium. Copy karo aur seedha apni video me use karo.</p><span class="go">All Prompts Dekho →</span></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="section-pad">
+  <div class="wrap">
+    <div class="plum-panel-cta cta-panel">
+      <h2>Pehli AI Video Aaj Hi Banao</h2>
+      <p>Slots limited hain kyunki har session personally main hi leta hoon. Apni date aaj hi lock karo.</p>
+      <div class="cta-btns">
+        <a class="grad-btn" href="index.html#book">Session Book Karo →</a>
+        <a class="wa" href="https://wa.me/918457999887" target="_blank" rel="noopener noreferrer">WhatsApp Pe Baat Karo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="images/tech-sakha-logo.jpg" alt="Tech Sakha logo">
+          <span>Tech <b>Sakha</b></span>
+        </div>
+        <p class="footer-about">AI aur digital skills, simple Hindi me — taaki har creator apne phone se professional videos bana sake.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/techsakha.in" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>@techsakha.in</a>
+          <a href="https://www.instagram.com/mitrajit_22" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>@mitrajit_22</a>
+          <a href="resources.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.5 7.2a2.8 2.8 0 0 0-1.97-1.98C18.8 4.75 12 4.75 12 4.75s-6.8 0-8.53.47A2.8 2.8 0 0 0 1.5 7.2 29.1 29.1 0 0 0 1 12a29.1 29.1 0 0 0 .5 4.8 2.8 2.8 0 0 0 1.97 1.98c1.73.47 8.53.47 8.53.47s6.8 0 8.53-.47a2.8 2.8 0 0 0 1.97-1.98A29.1 29.1 0 0 0 23 12a29.1 29.1 0 0 0-.5-4.8ZM9.75 15.5v-7l6 3.5-6 3.5Z"/></svg>YouTube</a>
+          <a href="https://superprofile.bio/mitrajit22" target="_blank" rel="noopener noreferrer">SuperProfile</a>
+          <a href="https://wa.me/918457999887" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.03c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c.01-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c.01 4.54-3.69 8.22-8.23 8.22Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.13-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.24-.01-.37.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Seekho</h4>
+        <ul>
+          <li><a href="index.html#book">1-on-1 Session — ₹1,999</a></li>
+          <li><a href="index.html#services">Skill Pack — ₹999</a></li>
+          <li><a href="index.html#stories">Student Stories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Free Library</h4>
+        <ul>
+          <li><a href="resources.html">YouTube Resources</a></li>
+          <li><a href="prompts.html">Prompts Library</a></li>
+          <li><a href="index.html#demo">Live Demo</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="https://wa.me/918457999887" target="_blank" rel="noopener noreferrer">WhatsApp — 84579 99887</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="index.html#how">How It Works</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Tech Sakha · Mitrajit Das</p>
+      <p>AI Video Editing · Sirf Phone Se</p>
+      <a href="https://tech-sakha-7eah.vercel.app/admin">Admin Login</a>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918457999887?text=Hi%20Tech%20Sakha!%20Mujhe%20AI%20video%20editing%20seekhni%20hai." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp pe baat karo">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.03c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c.01-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c.01 4.54-3.69 8.22-8.23 8.22Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.13-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.24-.01-.37.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/></svg>
+</a>
+
+<script>
+window.__tsServiceTopics = ["Landing Page","Business Website","Premium Website","Starter Store","Growth Store","Reel / Short Editing","YouTube Video Editing","Monthly Video Pack","Social Media Post","YouTube Thumbnail","Logo Design","Monthly Design Pack","Only Campaign Setup","Ad Management — Weekly"];
+</script>
+<script src="app.js"></script>
+</body>
+</html>
